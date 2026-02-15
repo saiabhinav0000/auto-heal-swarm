@@ -1,0 +1,5 @@
+__pychache__/
+venv/
+.env
+*.log
+.DS_Store
